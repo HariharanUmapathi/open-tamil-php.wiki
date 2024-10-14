@@ -1,3 +1,4 @@
 Welcome to the open-tamil wiki!
-# TOC
+# Table Of Contents
+
 * Tamil/UTF8.php
